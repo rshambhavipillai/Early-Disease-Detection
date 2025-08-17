@@ -1,7 +1,10 @@
 Early Disease Detection using LSTM Networks 🩺
+
 This project demonstrates an approach to early disease detection by leveraging Long Short-Term Memory (LSTM) neural networks to identify anomalies in simulated physiological time-series data. The core idea is to train an LSTM model on "normal" physiological patterns and then flag significant deviations (anomalies) as potential indicators of health issues.
 
 ✨ Features
+
+
 Simulated Physiological Data: Generates synthetic time-series data for heart rate and SpO2 with built-in trends, seasonality, and discrete anomalies.
 
 Data Preprocessing: Includes steps for feature scaling (MinMaxScaler) to normalize data for neural network input.
@@ -108,4 +111,5 @@ Explainable AI: Explore methods to understand why the model flagged certain data
 Real-time Monitoring: Adapt the model for real-time streaming data analysis.
 
 📄 License
+
 This project is open-sourced under the MIT License.
